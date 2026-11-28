@@ -1,0 +1,29 @@
+# Render blueprint for the ShyldX API (the console is hosted on Vercel).
+#
+#   Render dashboard -> New -> Blueprint -> this repository.
+#
+# Public demo settings: interface capture is off (a hosted container has no NIC
+# worth sniffing), uploads are capped, and deleting jobs needs the generated
+# operator token. Set SHYLDX_CORS_ORIGINS to the Vercel console's URL.
+# The free plan has no persistent disk, so jobs and stored captures last until
+# the instance restarts or sleeps.
+services:
+  - type: web
+    name: shyldx-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: SHYLDX_INTERFACE_CAPTURE
+        value: "0"
+      - key: SHYLDX_MAX_UPLOAD_MB
+        value: "25"
+      - key: SHYLDX_SEED_DEMO
+        value: "1"
+      - key: SHYLDX_API_TOKEN
+        generateValue: true
+      - key: SHYLDX_CORS_ORIGINS
+        sync: false
