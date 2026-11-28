@@ -1,0 +1,56 @@
+{
+  "model_version": "pcap-dataset-2026-11-27-rf",
+  "algo": "rf",
+  "source": "pcap-dataset",
+  "n_train": 1009,
+  "n_test": 236,
+  "accuracy": 1.0,
+  "f1_macro": 1.0,
+  "per_class": {
+    "Chat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Email": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "ICMP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Video": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "VoIP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Web": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    }
+  },
+  "feature_importance": {
+    "pkt_size_mean": 0.10289,
+    "pkt_size_std": 0.09145,
+    "pkt_size_p10": 0.12479,
+    "pkt_size_p90": 0.09398,
+    "iat_mean_ms": 0.14627,
+    "iat_std_ms": 0.1351,
+    "dir_ratio": 0.06811,
+    "burst_count": 0.06874,
+    "burst_gap_ratio": 0.00724,
+    "payload_size_var_burst": 0.01326,
+    "rate_pps": 0.14816
+  },
+  "generated_at": "2026-11-27T07:13:09.915372+00:00",
+  "note": "Trained on the captured Stage 0 dataset."
+}

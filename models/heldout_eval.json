@@ -1,0 +1,461 @@
+{
+  "generated_at": "2026-11-27T07:14:22.182584+00:00",
+  "n_captures": 300,
+  "model": "RandomForest(150 trees, depth 16, balanced) -- the shipped Stage 4b family",
+  "traffic_type": {
+    "all_features": {
+      "random_stratified_5fold": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        }
+      },
+      "leave_one_cipher_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "3DES-CBC": {
+            "n": 51,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-128-CBC": {
+            "n": 57,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-128-GCM": {
+            "n": 50,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-256-CBC": {
+            "n": 52,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-256-GCM": {
+            "n": 41,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "DES-CBC": {
+            "n": 49,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "leave_one_dh_group_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "ECP256": {
+            "n": 102,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "MODP1024": {
+            "n": 100,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "MODP2048": {
+            "n": 98,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "leave_one_mode_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "transport": {
+            "n": 137,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "tunnel": {
+            "n": 163,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "leave_one_ip_version_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "IPv4": {
+            "n": 152,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "IPv6": {
+            "n": 148,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "group_5fold_by_config": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "fold1": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold2": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold3": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold4": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold5": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      }
+    },
+    "without_volume_features": {
+      "random_stratified_5fold": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        }
+      },
+      "leave_one_cipher_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "3DES-CBC": {
+            "n": 51,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-128-CBC": {
+            "n": 57,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-128-GCM": {
+            "n": 50,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-256-CBC": {
+            "n": 52,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "AES-256-GCM": {
+            "n": 41,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "DES-CBC": {
+            "n": 49,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "leave_one_dh_group_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "ECP256": {
+            "n": 102,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "MODP1024": {
+            "n": 100,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "MODP2048": {
+            "n": 98,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "leave_one_mode_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "transport": {
+            "n": 137,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "tunnel": {
+            "n": 163,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "leave_one_ip_version_out": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "IPv4": {
+            "n": 152,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "IPv6": {
+            "n": 148,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      },
+      "group_5fold_by_config": {
+        "pooled": {
+          "n": 300,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "per_held_out_group": {
+          "fold1": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold2": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold3": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold4": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          },
+          "fold5": {
+            "n": 60,
+            "accuracy": 1.0,
+            "f1_macro": 1.0
+          }
+        }
+      }
+    },
+    "group_5fold_by_config_confusions": []
+  },
+  "mode_inference": {
+    "random_stratified_5fold": {
+      "pooled": {
+        "n": 300,
+        "accuracy": 0.8867,
+        "f1_macro": 0.8865
+      }
+    },
+    "leave_one_cipher_out": {
+      "pooled": {
+        "n": 300,
+        "accuracy": 0.8667,
+        "f1_macro": 0.8657
+      },
+      "per_held_out_group": {
+        "3DES-CBC": {
+          "n": 51,
+          "accuracy": 1.0,
+          "f1_macro": 1.0
+        },
+        "AES-128-CBC": {
+          "n": 57,
+          "accuracy": 0.7719,
+          "f1_macro": 0.7694
+        },
+        "AES-128-GCM": {
+          "n": 50,
+          "accuracy": 0.84,
+          "f1_macro": 0.839
+        },
+        "AES-256-CBC": {
+          "n": 52,
+          "accuracy": 0.8654,
+          "f1_macro": 0.8591
+        },
+        "AES-256-GCM": {
+          "n": 41,
+          "accuracy": 0.8537,
+          "f1_macro": 0.8514
+        },
+        "DES-CBC": {
+          "n": 49,
+          "accuracy": 0.8776,
+          "f1_macro": 0.8771
+        }
+      }
+    },
+    "leave_one_dh_group_out": {
+      "pooled": {
+        "n": 300,
+        "accuracy": 0.8533,
+        "f1_macro": 0.8528
+      },
+      "per_held_out_group": {
+        "ECP256": {
+          "n": 102,
+          "accuracy": 0.8431,
+          "f1_macro": 0.8426
+        },
+        "MODP1024": {
+          "n": 100,
+          "accuracy": 0.85,
+          "f1_macro": 0.8499
+        },
+        "MODP2048": {
+          "n": 98,
+          "accuracy": 0.8673,
+          "f1_macro": 0.8642
+        }
+      }
+    },
+    "leave_one_ip_version_out": {
+      "pooled": {
+        "n": 300,
+        "accuracy": 0.5533,
+        "f1_macro": 0.5513
+      },
+      "per_held_out_group": {
+        "IPv4": {
+          "n": 152,
+          "accuracy": 0.5329,
+          "f1_macro": 0.4736
+        },
+        "IPv6": {
+          "n": 148,
+          "accuracy": 0.5743,
+          "f1_macro": 0.4471
+        }
+      }
+    },
+    "group_5fold_by_config": {
+      "pooled": {
+        "n": 300,
+        "accuracy": 0.8767,
+        "f1_macro": 0.8759
+      },
+      "per_held_out_group": {
+        "fold1": {
+          "n": 60,
+          "accuracy": 0.9167,
+          "f1_macro": 0.9161
+        },
+        "fold2": {
+          "n": 60,
+          "accuracy": 0.95,
+          "f1_macro": 0.9475
+        },
+        "fold3": {
+          "n": 60,
+          "accuracy": 0.8833,
+          "f1_macro": 0.8825
+        },
+        "fold4": {
+          "n": 60,
+          "accuracy": 0.7833,
+          "f1_macro": 0.7833
+        },
+        "fold5": {
+          "n": 60,
+          "accuracy": 0.85,
+          "f1_macro": 0.85
+        }
+      }
+    },
+    "leave_one_traffic_class_out": {
+      "pooled": {
+        "n": 300,
+        "accuracy": 0.53,
+        "f1_macro": 0.5262
+      },
+      "per_held_out_group": {
+        "Chat": {
+          "n": 38,
+          "accuracy": 0.5263,
+          "f1_macro": 0.3448
+        },
+        "Email": {
+          "n": 48,
+          "accuracy": 0.5417,
+          "f1_macro": 0.4198
+        },
+        "ICMP": {
+          "n": 57,
+          "accuracy": 0.5439,
+          "f1_macro": 0.5099
+        },
+        "Video": {
+          "n": 49,
+          "accuracy": 0.5918,
+          "f1_macro": 0.3718
+        },
+        "VoIP": {
+          "n": 57,
+          "accuracy": 0.4912,
+          "f1_macro": 0.3294
+        },
+        "Web": {
+          "n": 51,
+          "accuracy": 0.4902,
+          "f1_macro": 0.4265
+        }
+      }
+    }
+  },
+  "note": "Each scheme holds out every capture sharing the named property, trains on the rest, and scores the held-out part. 'pooled' concatenates all held-out predictions. The dataset is lab-clean, one class per capture."
+}
